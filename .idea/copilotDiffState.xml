@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/com/example/netflux/config/CorsConfig.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/example/netflux/config/CorsConfig.java" />
+              <option name="updatedContent" value="package com.example.netflux.config;&#10;&#10;import org.springframework.context.annotation.Bean;&#10;import org.springframework.context.annotation.Configuration;&#10;import org.springframework.web.servlet.config.annotation.CorsRegistry;&#10;import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;&#10;&#10;@Configuration&#10;public class CorsConfig {&#10;&#10;    @Bean&#10;    public WebMvcConfigurer corsConfigurer() {&#10;        return new WebMvcConfigurer() {&#10;            @Override&#10;            public void addCorsMappings(CorsRegistry registry) {&#10;                registry.addMapping(&quot;/api/**&quot;)&#10;                        .allowedOrigins(&quot;http://localhost:8080&quot;)&#10;                        .allowedMethods(&quot;GET&quot;, &quot;POST&quot;, &quot;PUT&quot;, &quot;DELETE&quot;, &quot;OPTIONS&quot;)&#10;                        .allowedHeaders(&quot;*&quot;);&#10;            }&#10;        };&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
